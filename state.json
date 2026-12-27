@@ -1,4 +1,4 @@
-{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8087601002","ranks":{"RANKED_SOLO_5x5":{"ladder":2083,"games":678},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
+{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8089763439","ranks":{"RANKED_SOLO_5x5":{"ladder":2083,"games":682},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
 {"id":"EUW1_8047836268","end":1794788626,"queue":420,"champ":"Garen","win":false,"score":28,"k":9,"d":12,"a":5,"csm":7.3,"dpm":850,"lp":null},
 {"id":"EUW1_8048171398","end":1794843760,"queue":420,"champ":"Garen","win":true,"score":62,"k":11,"d":4,"a":2,"csm":9.1,"dpm":953,"lp":null},
 {"id":"EUW1_8048202001","end":1794845514,"queue":420,"champ":"Fiora","win":true,"score":51,"k":9,"d":4,"a":1,"csm":6.9,"dpm":681,"lp":null},
@@ -29,4 +29,8 @@
 {"id":"EUW1_8084061618","end":1797896935,"queue":420,"champ":"Garen","win":false,"score":58,"k":18,"d":7,"a":7,"csm":8.9,"dpm":1502,"lp":null},
 {"id":"EUW1_8084094956","end":1797899947,"queue":420,"champ":"Fiora","win":true,"score":52,"k":13,"d":15,"a":14,"csm":6.6,"dpm":1587,"lp":null},
 {"id":"EUW1_8087566836","end":1798233321,"queue":420,"champ":"Locke","win":false,"score":19,"k":4,"d":8,"a":1,"csm":6.4,"dpm":634,"lp":null},
-{"id":"EUW1_8087601002","end":1798235300,"queue":420,"champ":"Garen","win":false,"score":60,"k":13,"d":6,"a":2,"csm":9.7,"dpm":1098,"lp":null}]}},"heartbeat":1797993313}
+{"id":"EUW1_8087601002","end":1798235300,"queue":420,"champ":"Garen","win":false,"score":60,"k":13,"d":6,"a":2,"csm":9.7,"dpm":1098,"lp":null},
+{"id":"EUW1_8089645892","end":1798406820,"queue":420,"champ":"Akshan","win":true,"score":69,"k":15,"d":4,"a":6,"csm":7.3,"dpm":1079,"lp":null},
+{"id":"EUW1_8089688733","end":1798408446,"queue":420,"champ":"Akshan","win":true,"score":64,"k":7,"d":4,"a":9,"csm":7.7,"dpm":1040,"lp":null},
+{"id":"EUW1_8089717369","end":1798410590,"queue":420,"champ":"Locke","win":false,"score":26,"k":10,"d":12,"a":7,"csm":6.7,"dpm":904,"lp":null},
+{"id":"EUW1_8089763439","end":1798412361,"queue":420,"champ":"Akshan","win":false,"score":20,"k":3,"d":11,"a":2,"csm":5.0,"dpm":597,"lp":null}]}},"heartbeat":1797993313}
