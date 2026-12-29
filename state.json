@@ -1,4 +1,4 @@
-{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8090923123","ranks":{"RANKED_SOLO_5x5":{"ladder":2205,"games":693},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
+{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8091469737","ranks":{"RANKED_SOLO_5x5":{"ladder":2185,"games":698},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
 {"id":"EUW1_8047836268","end":1794788626,"queue":420,"champ":"Garen","win":false,"score":28,"k":9,"d":12,"a":5,"csm":7.3,"dpm":850,"lp":null},
 {"id":"EUW1_8048171398","end":1794843760,"queue":420,"champ":"Garen","win":true,"score":62,"k":11,"d":4,"a":2,"csm":9.1,"dpm":953,"lp":null},
 {"id":"EUW1_8048202001","end":1794845514,"queue":420,"champ":"Fiora","win":true,"score":51,"k":9,"d":4,"a":1,"csm":6.9,"dpm":681,"lp":null},
@@ -44,4 +44,9 @@
 {"id":"EUW1_8090809262","end":1798498381,"queue":420,"champ":"Locke","win":true,"score":36,"k":7,"d":7,"a":2,"csm":7.2,"dpm":866,"lp":null},
 {"id":"EUW1_8090843427","end":1798500684,"queue":420,"champ":"Sylas","win":true,"score":49,"k":8,"d":10,"a":9,"csm":6.7,"dpm":1311,"lp":null},
 {"id":"EUW1_8090896821","end":1798502516,"queue":420,"champ":"Fiora","win":true,"score":42,"k":8,"d":8,"a":7,"csm":6.2,"dpm":985,"lp":null},
-{"id":"EUW1_8090923123","end":1798504825,"queue":420,"champ":"Akshan","win":false,"score":73,"k":18,"d":4,"a":7,"csm":8.1,"dpm":1454,"lp":null}]}},"heartbeat":1797993313}
+{"id":"EUW1_8090923123","end":1798504825,"queue":420,"champ":"Akshan","win":false,"score":73,"k":18,"d":4,"a":7,"csm":8.1,"dpm":1454,"lp":null},
+{"id":"EUW1_8091267525","end":1798554972,"queue":420,"champ":"Akshan","win":false,"score":49,"k":13,"d":8,"a":8,"csm":5.6,"dpm":932,"lp":null},
+{"id":"EUW1_8091299846","end":1798556974,"queue":420,"champ":"Fiora","win":true,"score":64,"k":11,"d":6,"a":9,"csm":7.2,"dpm":1222,"lp":null},
+{"id":"EUW1_8091382950","end":1798562722,"queue":420,"champ":"Gwen","win":false,"score":51,"k":16,"d":10,"a":4,"csm":8.1,"dpm":2508,"lp":null},
+{"id":"EUW1_8091425355","end":1798564642,"queue":420,"champ":"Garen","win":true,"score":84,"k":16,"d":2,"a":3,"csm":9.7,"dpm":1318,"lp":null},
+{"id":"EUW1_8091469737","end":1798566821,"queue":420,"champ":"Locke","win":false,"score":10,"k":5,"d":10,"a":6,"csm":6.3,"dpm":473,"lp":null}]}},"heartbeat":1797993313}
