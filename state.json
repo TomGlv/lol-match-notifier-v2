@@ -1,4 +1,4 @@
-{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8093400227","ranks":{"RANKED_SOLO_5x5":{"ladder":2245,"games":701},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
+{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8094425089","ranks":{"RANKED_SOLO_5x5":{"ladder":2164,"games":707},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
 {"id":"EUW1_8047836268","end":1794788626,"queue":420,"champ":"Garen","win":false,"score":28,"k":9,"d":12,"a":5,"csm":7.3,"dpm":850,"lp":null},
 {"id":"EUW1_8048171398","end":1794843760,"queue":420,"champ":"Garen","win":true,"score":62,"k":11,"d":4,"a":2,"csm":9.1,"dpm":953,"lp":null},
 {"id":"EUW1_8048202001","end":1794845514,"queue":420,"champ":"Fiora","win":true,"score":51,"k":9,"d":4,"a":1,"csm":6.9,"dpm":681,"lp":null},
@@ -52,4 +52,10 @@
 {"id":"EUW1_8091469737","end":1798566821,"queue":420,"champ":"Locke","win":false,"score":10,"k":5,"d":10,"a":6,"csm":6.3,"dpm":473,"lp":null},
 {"id":"EUW1_8093351076","end":1798722951,"queue":420,"champ":"Akshan","win":true,"score":64,"k":8,"d":2,"a":4,"csm":7.0,"dpm":709,"lp":null},
 {"id":"EUW1_8093365185","end":1798725350,"queue":420,"champ":"Garen","win":true,"score":44,"k":14,"d":8,"a":6,"csm":7.6,"dpm":950,"lp":null},
-{"id":"EUW1_8093400227","end":1798727123,"queue":420,"champ":"Akshan","win":true,"score":44,"k":7,"d":6,"a":4,"csm":7.5,"dpm":692,"lp":null}]}},"heartbeat":1797993313}
+{"id":"EUW1_8093400227","end":1798727123,"queue":420,"champ":"Akshan","win":true,"score":44,"k":7,"d":6,"a":4,"csm":7.5,"dpm":692,"lp":null},
+{"id":"EUW1_8094152604","end":1798812651,"queue":420,"champ":"Garen","win":false,"score":31,"k":2,"d":4,"a":2,"csm":10.1,"dpm":681,"lp":null},
+{"id":"EUW1_8094176842","end":1798814457,"queue":420,"champ":"Evelynn","win":true,"score":69,"k":9,"d":2,"a":5,"csm":7.6,"dpm":712,"lp":null},
+{"id":"EUW1_8094201133","end":1798816711,"queue":420,"champ":"Akshan","win":false,"score":48,"k":16,"d":8,"a":10,"csm":5.7,"dpm":1145,"lp":null},
+{"id":"EUW1_8094257593","end":1798819226,"queue":420,"champ":"Akshan","win":false,"score":40,"k":13,"d":10,"a":5,"csm":6.3,"dpm":1015,"lp":null},
+{"id":"EUW1_8094287030","end":1798821577,"queue":420,"champ":"Akshan","win":false,"score":45,"k":16,"d":9,"a":7,"csm":8.1,"dpm":1131,"lp":null},
+{"id":"EUW1_8094425089","end":1798827891,"queue":420,"champ":"Akshan","win":false,"score":18,"k":6,"d":10,"a":0,"csm":5.6,"dpm":576,"lp":null}]}},"heartbeat":1797993313}
