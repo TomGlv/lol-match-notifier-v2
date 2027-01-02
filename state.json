@@ -1,4 +1,4 @@
-{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8094899116","ranks":{"RANKED_SOLO_5x5":{"ladder":2162,"games":711},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
+{"players":{"DembouzPartouz#669":{"last_match":"EUW1_8095457332","ranks":{"RANKED_SOLO_5x5":{"ladder":2141,"games":712},"RANKED_FLEX_SR":{"ladder":1081,"games":27}},"history":[
 {"id":"EUW1_8047836268","end":1794788626,"queue":420,"champ":"Garen","win":false,"score":28,"k":9,"d":12,"a":5,"csm":7.3,"dpm":850,"lp":null},
 {"id":"EUW1_8048171398","end":1794843760,"queue":420,"champ":"Garen","win":true,"score":62,"k":11,"d":4,"a":2,"csm":9.1,"dpm":953,"lp":null},
 {"id":"EUW1_8048202001","end":1794845514,"queue":420,"champ":"Fiora","win":true,"score":51,"k":9,"d":4,"a":1,"csm":6.9,"dpm":681,"lp":null},
@@ -63,4 +63,7 @@
 {"id":"EUW1_8094654151","end":1798838862,"queue":420,"champ":"Garen","win":false,"score":31,"k":6,"d":10,"a":3,"csm":9.1,"dpm":799,"lp":null},
 {"id":"EUW1_8094711031","end":1798840890,"queue":420,"champ":"Fiora","win":true,"score":30,"k":3,"d":7,"a":2,"csm":8.0,"dpm":578,"lp":null},
 {"id":"EUW1_8094859217","end":1798847371,"queue":420,"champ":"Fiora","win":false,"score":37,"k":7,"d":7,"a":5,"csm":6.9,"dpm":967,"lp":null},
-{"id":"EUW1_8094899116","end":1798849166,"queue":1750,"champ":"Nasus","win":true,"score":49,"k":9,"d":6,"a":9,"csm":0.0,"dpm":1926,"lp":null}]}},"heartbeat":1797993313}
+{"id":"EUW1_8094899116","end":1798849166,"queue":1750,"champ":"Nasus","win":true,"score":49,"k":9,"d":6,"a":9,"csm":0.0,"dpm":1926,"lp":null},
+{"id":"EUW1_8095384912","end":1798906542,"queue":400,"champ":"Vayne","win":false,"score":41,"k":14,"d":11,"a":9,"csm":8.2,"dpm":1021,"lp":null},
+{"id":"EUW1_8095428916","end":1798908410,"queue":400,"champ":"Twitch","win":true,"score":36,"k":8,"d":8,"a":3,"csm":6.5,"dpm":570,"lp":null},
+{"id":"EUW1_8095457332","end":1798910728,"queue":420,"champ":"Akshan","win":false,"score":44,"k":13,"d":10,"a":6,"csm":6.1,"dpm":997,"lp":-21}]}},"heartbeat":1797993313}
